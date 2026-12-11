@@ -22,7 +22,6 @@ def main() -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
     destination = out_dir / "entry.png"
     shutil.copyfile(artwork, destination)
-    os.chmod(out_dir, 0o755)
     os.chmod(destination, 0o644)
 
 
